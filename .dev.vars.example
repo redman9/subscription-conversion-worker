@@ -1,0 +1,2 @@
+ORIGIN_SUBSCRIPTION_URL=https://example.invalid/subscription/example
+SUBSCRIPTION_TOKEN=replace-with-a-random-256-bit-token
